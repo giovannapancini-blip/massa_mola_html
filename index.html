@@ -143,7 +143,6 @@
         <li><button class="nav-btn active" onclick="showSection('introducao')">Introduçao e Hipóteses</button></li>
         <li><button class="nav-btn" onclick="showSection('fundamentos')">Teórica e máteriais</button></li>
         <li><button class="nav-btn" onclick="showSection('Medidas')">Experiencia e Observações</button></li>
-        <li><button class="nav-btn" onclick="showSection('Procedimento e Dados')">Procedimento e Dados</button></li>
         <li><button class="nav-btn" onclick="showSection('Conclusão')">Incertezas e Conclusão </button></li>
       </ul>
     </nav>
@@ -194,7 +193,7 @@
 
     <!-- Seção 2: fundamentos -->
     <section id="fundamentos" class="section">
-      <h2>Procedimento Experimental</h2>
+      <h2><b>Procedimento Experimental</b></h2>
       <p>A montagem consistiu em um suporte rígido com haste vertical fixado à bancada, mola na horizontal em suspensão,
         conjunto de massas colocadas no gancho, régua milimetrada vertical (resolução de 1mm), marcador fiducial (ponto
         de referência fixo) alinhado à posição de equilíbrio estático e cronômetro digital.</p>
@@ -206,22 +205,57 @@
         <p><b>Várias molas:</b> Usadas para medir diferentes constantes elásticas.</p>
         <p><b>Haste de suporte:</b> Base para segurar as molas e os pesos em suspensão.</p>
         <p><b>Várias massas</b> Para aumentar a distorção da mola.</p>  
+        <br>
+        <br>
+        <h2><b>Modelo Físico-Teórico</b></h2>
+        <p>A força elástica obedece à Lei de Hooke (F=-kx em torno da posição de equilíbrio dinâmico em um sistema vertical, onde o peso de equilíbrio compensa a elongação), gerando aceleração proporcional e oposta ao deslocamento, com frequência angular.
+        </p>
+        <br>]
+        <p>Elevando ambos os lados ao quadrado, obtêm-se as relações de linearização:</p>
+        <br>
+        <p>Durante o movimento, ocorre a conversão contínua entre energia cinética, energia potencial elástica e energia potencial gravitacional, com conservação da energia mecânica na ausência de forças dissipativas.
+        </p>
+
 
     </section>
 
     <!-- Seção 3: Medidas -->
     <section id="Medidas" class="section">
+      <b><h2>Tabelas de Dados Brutos e Processados</h2></b>
+      <br>
+<p>Etapa 1 — Dependência com a Massa (m)</p>
 
-    </section>
 
-    <!-- Seção 4: Procedimento e Dados -->
-    <section id="Procedimento e Dados" class="section">
+<br>
+<p>Etapa 2 — Dependência com a Constante Elástica (k)</p>
 
-    </section>
+<br>
+<p>Etapa 3 — Dependência com a Amplitude Inicial (A0)</p>
+<br>
+<p>Parâmetros fixos: m= [valor] kg | k= [valor] N/m | T0 (para A0=2,0cm) = [valor] s</p>
+
+<br>
+<br>
+<b></b><h2> Análise Gráfica</h2></b>
+<br>
+<p>Etapa 1 (Tm e T2m): [Descreva a curva crescente de T vs. m e informe o coeficiente angular/gradiente da reta em T² vs. m, calculando k_exp = 4π² / gradiente e comparando com k_ref.]</p>
+<p>Etapa 2 (Tk e T21/k): [Descreva o decaimento de T vs. k e informe o gradiente da reta em T² vs. 1/k, calculando m_exp = gradiente / (4π²) e comparando com m_ref.]</p>
+<p>Etapa 3 (TA0/T0A0): [Avalie se os pontos se mantêm próximos de 1,0 e indique em qual amplitude surgem eventuais desvios.]</p>    
+
+
+</section>
 
     <!-- Seção 5: conclusao -->
     <section id="Conclusão" class="section">
-
+<b><h2>Discussão de Fontes de Erro</h2></b>
+<br>
+<p>Tempo de reação da pessoa: Acionamentos e paradas manuais do cronômetro, enfraquecidos pela contagem de 10 oscilações e pela passagem no ponto de equilíbrio (velocidade máxima).</p>
+<p>Erro de paralaxe e leitura posicional: Leitura da amplitude A0 e do marcador fiducial na régua milimetrada (1mm).</p>
+<p>Oscilações erradas: Pequenos movimentos laterais ou pendulares fora do eixo vertical estrito.</p>
+<p>Massa efetiva da mola e resistência do ar: A mola real possui massa própria (não inteiramente desprezível) e sofre amortecimento aerodinâmico, que podem alterar levemente o período observado.</p>
+<p>Limite de linearidade / regime elástico: Possíveis desvios da Lei de Hooke ou folga da mola em amplitudes maiores.</p>
+<br>
+<b></b><h2></h2>
     </section>
 
   </main>
